@@ -1,1 +1,19 @@
 console.log("Shivansh")
+
+What is a Packed Array?
+
+Array with no missing indexes.
+
+[1,2,3,4]
+What is a Holey Array?
+
+Array containing empty slots.
+
+[1,,3]
+Which is faster?
+
+✅ Packed Arrays
+
+Why?
+
+Because V8 Engine optimizes them better.

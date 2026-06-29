@@ -1,0 +1,34 @@
+//setTimeout() and clearTimeout()
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur code</h1>
+    <button id="stop">Stop</button>
+</body>
+<script>
+    const sayHitesh = function(){
+        console.log("Hitesh");
+    }
+    const changeText = function(){
+        document.querySelector('h1').innerHTML = "best JS series"
+    }
+
+    const changeMe = setTimeout(changeText, 2000)
+// Syntax:
+// setTimeout(function, timeInMilliseconds)
+
+    document.querySelector('#stop').addEventListener('click', function(){
+        clearTimeout(changeMe)
+// clearTimeout(changeMe)
+// Cancels the timer before it executes.
+        console.log("STOPPED")
+    })
+</script>
+</html>
+
+//This code demonstrates asynchronous JavaScript using setTimeout() to execute a task after 2 seconds and clearTimeout() to cancel that task when the user clicks the Stop button
